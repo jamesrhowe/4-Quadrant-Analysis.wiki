@@ -1,1 +1,6 @@
+![](https://jamesrhowevi.files.wordpress.com/2018/06/quadrantsexpanded.png)
+
+Left: Visualization of the 4 quadrants in the chamber. Odors are released into the lower right quadrant, colored red. The other three quadrants, all tinged some form of blue, contain no odor. Right: Innate attraction and aversion to a set of odors, as measured using the Quadrant Occupancy metric in the 4 Quadrant Chamber. Reproduced from Root _et al., Nature_ (2014).
+
+
 The Quadrant Occupancy metric was originally developed as a custom behavioral measure of attraction and aversion in the first 4-quadrant olfactometer in [Vet _et al., Physiol. Entomol._ (1983)](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-3032.1983.tb00338.x). This olfactometer was originally used to measure innate olfactory valence in flies, and was the earliest predecessor for the mouse 4 Quadrant Chamber. The measure was first adapted for use in innate mouse olfaction in [Vyas _et al., PNAS_ (2007)](https://www.ncbi.nlm.nih.gov/pubmed/17404235). It was used in the original paper introducing the mouse 4 Quadrant Chamber, [Root _et al., Nature_ (2014)](https://www.ncbi.nlm.nih.gov/pubmed/25383519).
